@@ -23,6 +23,8 @@ The PDF is the published file, byte for byte.
 
 **Companion paper:** Its expanded companion paper is **[Sovereign Statecraft in the Neural Age: A Comprehensive KSCCN Mega Trends Paper (2027–2035)](https://github.com/drmuntasir/ksccn-sovereign-statecraft-neural-age-mega-trends)** ([DOI 10.5281/zenodo.25755330](https://doi.org/10.5281/zenodo.25755330)), which adds thirteen figures and six interactive graphics.
 
+**Related papers:** **[Sovereign Statecraft in the Neural Age: A Comprehensive KSCCN Mega Trends Paper (2027–2035)](https://github.com/drmuntasir/ksccn-sovereign-statecraft-neural-age-mega-trends)** ([DOI 10.5281/zenodo.25755330](https://doi.org/10.5281/zenodo.25755330)); **[Ten Mega Trends in Modern Warcraft for 2027: A KSCCN Foresight Paper on Multi-Domain Warfare, Algorithmic Doctrine, and Sovereign Resilience](https://github.com/drmuntasir/ksccn-ten-mega-trends-modern-warcraft-2027)** ([DOI 10.5281/zenodo.25819033](https://doi.org/10.5281/zenodo.25819033)).
+
 ## Contents
 
 | Path | Description |
